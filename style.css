@@ -1,0 +1,15 @@
+.background{
+    
+    height: 100vh;
+    width: 100vw;
+    background-color: #37353E;
+ 
+}
+.matter{
+ color:#D3DAD9;
+ 
+
+}
+.profile{
+    border-radius:50%;
+}
